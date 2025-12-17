@@ -14,11 +14,6 @@ def convertToHex4(num):
 def convertToScaledHex32(num):
     return f"{(num-5)*100:08X}"
 
-##Applies a 32-bit mask to a 32-bit integer (num)
-## num is passed as a 32-bit hex string
-def maskOperation(num, mask):
-    return hex(int(num, 16) & mask)
-
 ##Linear Relationship for CS1 and CS2 as expressed by this formula:
 #Divide the sum of the nibbles by 5 then multiply by (-5x + (10 + 16*floor(x/3)) 
 ##Then add Nibble X back into it with mask and modulo 15
